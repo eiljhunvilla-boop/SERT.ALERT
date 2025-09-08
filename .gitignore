@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.expo/
+.expo-shared/
+*.log
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+build/
+ios/
+android/
